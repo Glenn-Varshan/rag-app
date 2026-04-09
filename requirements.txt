@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+psycopg2-binary
+pgvector
+openai
+python-dotenv
+streamlit
+requests
+python-multipart
+db
+flask
+flask-cors
+fitz
+pymupdf 

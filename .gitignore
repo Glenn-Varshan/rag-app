@@ -1,0 +1,6 @@
+venv/
+embed_creation/
+
+backend/__pycache__
+
+git-diagnostics-2026-04-09-1205.zip
